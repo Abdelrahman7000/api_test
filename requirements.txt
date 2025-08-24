@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-jose[cryptography] # For JSON Web Tokens
+passlib[bcrypt] # For password hashing
+pyodbc
+python-dotenv # To load environment variables from a .env file
